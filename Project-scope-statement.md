@@ -1,5 +1,3 @@
-Welcome to the holyday-planner wiki!
-
 ## Project justification
 I need this web application because I want to:
 * Have a simple, easy to use, modern looking tool which helps me to, quickly, plan my annual holidays
