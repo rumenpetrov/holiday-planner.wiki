@@ -9,7 +9,7 @@ I need this web application because I want to:
 Deliver web application based on [Web components](https://developer.mozilla.org/en-US/docs/Web/Web_Components) and Static Site Generation(SSG) using [Astro JS](https://astro.build/), because these technologies will get more widely adopted with time and they will future-proof the application. It will contain "Home" page with relevant information for quick access and "This year" page showing a full year of holidays including a preview of the next year.
 
 ## Acceptance criteria
-This is delivered when everybody can access the application on [rumenpetrov.github.io/holyday-planner](https://rumenpetrov.github.io/holyday-planner/). There are no defects that prevent using the main functionality. Visually and functionally, the application looks and performs as described in the specifications and the designs.
+This is delivered when everybody can access the application on [rumenpetrov.github.io/holiday-planner](https://rumenpetrov.github.io/holyday-planner/). There are no defects that prevent using the main functionality. Visually and functionally, the application looks and performs as described in the specifications and the designs.
 
 ## Deliverables
 * Project deliverables
