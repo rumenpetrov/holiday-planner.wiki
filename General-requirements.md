@@ -14,3 +14,4 @@
 * The application must show header containing logo and navigation to every page
 * The application must show upcoming holiday section on the home page by fetching and filtering the data from Google calendar
 * The application must show public list of annual holidays per month on a dedicated page by fetching the data from Google calendar
+* The application should display days off suggestions for months that have public holidays (similar functionality as in http://xn--b1aekbb1acci5f.com/pochivnidni2023.html)
