@@ -21,7 +21,8 @@ This is delivered when everybody can access the application on [rumenpetrov.gith
 
 ## Project exclusions
 * Custom BE API is out of the scope of the project, Google calendar will be used instead.
-* Only Bulgarian language is used through the application
+* ~~Only Bulgarian language is used through the application~~
+* Bulgarian and English are available to use as interface languages
 
 ## Constrains
 * Number of participants - personal project
